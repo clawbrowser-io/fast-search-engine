@@ -1,0 +1,11 @@
+{
+  "name": "fast-search-engine",
+  "version": "1.0.0",
+  "description": "Multi-channel web search powered by ClawBrowser headless browser. Supports search engines, social platforms, content sites, and any website with JS execution.",
+  "author": "clawbrowser-io",
+  "license": "MIT",
+  "requires": "clawbrowser CLI",
+  "engines_supported": "unlimited (AI constructs URLs dynamically)",
+  "platform_categories": ["social", "academic", "tech", "news", "video", "finance", "shopping"],
+  "requires_api_key": false
+}
